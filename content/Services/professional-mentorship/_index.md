@@ -57,11 +57,18 @@ description: "Professional mentorship to build a clear career identity, position
 
 > **تنبيه مهم:** للمدفوعات الدولية، تواصل معي مباشرة على **[contact@mulhamfetna.com](mailto:contact@mulhamfetna.com)** وسيتم التعامل يدويًا مؤقتًا إلى أن يصبح حجم الطلب مبررًا لنظام دفع آلي.
 
-### خطوات الحجز (مهم)
-1. حوّل الرسوم عبر ShamCash أولًا.
-2. احجز الموعد عبر Cal.
-3. أي حجز بدون تأكيد الدفع يتم إلغاؤه تلقائيًا.
+{{< alert "triangle-exclamation" >}}
+**تنبيه هام جداً — شرط أساسي لتأكيد الحجز:**
 
+- **الموافقة اليدوية:** جميع الحجوزات تخضع للمراجعة والقبول أو الرفض اليدوي (**Confirm / Reject**) ولا يتم تأكيد أي جلسة تلقائياً.
+- **مطابقة البيانات (إلزامي):** يجب عليك كتابة بياناتك الكاملة والمطابقة (**الاسم الكامل + البريد الإلكتروني + رقم الواتساب + اسم الخدمة**) في **ملاحظات التحويل عبر ShamCash** وأيضاً في **نموذج وملاحظات الحجز على Cal.com** لكي نتمكن من ربط دفعتك بحجزك.
+- **الإلغاء التلقائي:** أي دفعة أو حجز لا يحتوي على هذه البيانات المطلوبة بشكل واضح ومطابق في المكانين معاً **يُلغى تلقائياً** دون استثناء.
+{{< /alert >}}
+
+### خطوات الحجز (مهم)
+1. حوّل الرسوم عبر **ShamCash** أولاً، واكتب في ملاحظات التحويل: **(الاسم الكامل + الإيميل + رقم الواتساب + اسم الخدمة)**.
+2. احجز الموعد المناسب عبر **Cal.com**، وأدخل نفس البيانات المطابقة تماماً مع تفاصيل التحويل في نموذج الحجز.
+3. انتظر رسالة تأكيد الحجز اليدوي (**Confirmed**) على بريدك الإلكتروني بعد مطابقة الدفعة.
 ### معلومات الدفع عبر ShamCash
 - **Payment Identifier:** `d9baec7d91b344eb9c2d04363dd84664`
 - للموبايل (مسح مباشر):
@@ -83,6 +90,9 @@ description: "Professional mentorship to build a clear career identity, position
 
 {{%/rtl%}}
 
+
+
+
 ## Booking Widget
 {{< cal-embed >}}
 
@@ -97,3 +107,11 @@ Professional mentorship for career positioning and personal brand clarity, inclu
 - Direct booking link: [https://cal.com/mulham-fetna/1-hour-meeting](https://cal.com/mulham-fetna/1-hour-meeting)
 - Pricing: $25 (Syria), $50–$75 (Diaspora/Gulf), $100 (International) per session.
 - For international payments, contact: [contact@mulhamfetna.com](mailto:contact@mulhamfetna.com) for manual handling.
+
+{{< alert "triangle-exclamation" >}}
+**IMPORTANT NOTICE — Mandatory to Confirm Your Booking:**
+
+- **Manual Approval Only:** All consultations require manual review and approval (**Confirm / Reject**) and are **NOT** auto-accepted.
+- **Matching Details Required:** You **MUST** include your exact full details (**Full Name, Email Address, WhatsApp Number, and Service Name**) in **BOTH** the **ShamCash payment note** AND the **Cal.com booking form/notes** so your payment can be linked to your booking.
+- **Automatic Cancellation:** Any booking or payment submitted without the required matching details in both places will be **automatically canceled** without exception.
+{{< /alert >}}
